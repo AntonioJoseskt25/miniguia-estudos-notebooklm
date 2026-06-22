@@ -152,3 +152,68 @@ Node.js: Ambiente que permite rodar JavaScript no servidor e possui suporte nati
 .
 Express.js: Um framework web minimalista e flexível para Node.js que fornece métodos utilitários de HTTP e middleware, facilitando a criação rápida de APIs robustas
 
+Miniguia de Estudo
+Resumo estruturado
+O que é uma API?
+
+API (Application Programming Interface) permite comunicação entre aplicações.
+
+Exemplo:
+
+Aplicativo → API → Banco de dados
+
+Métodos HTTP
+
+GET:
+Recupera dados.
+
+POST:
+Cria novos dados.
+
+PUT:
+Atualiza dados existentes.
+
+DELETE:
+Remove dados.
+
+Express
+
+Framework do Node.js utilizado para:
+
+Criar rotas;
+Receber requisições;
+Enviar respostas;
+Construir APIs rapidamente.
+
+Exemplo:
+
+const express = require('express');
+
+const app = express();
+
+app.get('/usuarios', (req,res)=>{
+res.send('Lista de usuários');
+});
+
+app.listen(3000);
+Glossário
+
+API:
+Interface de comunicação entre sistemas.
+
+REST:
+Modelo arquitetural baseado em recursos.
+
+Endpoint:
+URL específica da API.
+
+JSON:
+Formato utilizado para troca de dados.
+
+Middleware:
+Função executada entre requisição e resposta.
+
+HTTP:
+Protocolo de comunicação da web.
+
+
